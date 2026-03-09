@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "congo-football-analytics"
+version = "0.1.0"
+description = "Football analytics for DR Congo national team"
+authors = [{name="Olivier Kashala"}]
+dependencies = [
+    "pandas",
+    "matplotlib",
+    "requests",
+    "beautifulsoup4",
+    "mplsoccer"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
